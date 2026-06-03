@@ -18,13 +18,13 @@
 <p align="center">
   <a href="mailto:raiparag08@gmail.com">Email</a>
   ·
-  <a href="https://linkedin.com">LinkedIn</a>
+  <a href="https://linkedin.com/paragrai03">LinkedIn</a>
   ·
-  <a href="https://github.com">GitHub</a>
+  <a href="https://github.com/paragrai03">GitHub</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME_HERE&label=Profile%20Views&color=6366F1&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=paragrai03&label=Profile%20Views&color=6366F1&style=flat-square" />
 </p>
 
 ---
@@ -122,7 +122,7 @@ Tools            Git • Visual Studio Code
 </p>
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME_HERE&bg_color=0B0F19&color=E6EDF3&line=6366F1&point=6366F1&area=true&hide_border=true" />
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=paragrai03&bg_color=0B0F19&color=E6EDF3&line=6366F1&point=6366F1&area=true&hide_border=true" />
 </p>
 
 ---
